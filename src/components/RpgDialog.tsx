@@ -66,9 +66,9 @@ export function RpgDialog({ station, onClose, onOpenModalTab }: RpgDialogProps) 
     <div
       role="dialog"
       aria-label={station.label}
-      className="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[min(94vw,760px)]"
+      className="fixed bottom-2.5 sm:bottom-4 left-1/2 -translate-x-1/2 z-40 w-[min(95vw,760px)]"
     >
-      <div className="pixel-window p-4 sm:p-5 space-y-3">
+      <div className="pixel-window p-3 sm:p-5 space-y-2 sm:space-y-3">
         <div className="flex items-center justify-between gap-2">
           <span
             className="font-pixel text-[10px] px-2.5 py-1 border-2"

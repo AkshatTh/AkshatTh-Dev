@@ -56,13 +56,13 @@ export function CartridgeModal({ tab, onChangeTab, onClose }: CartridgeModalProp
         onClick={(e) => e.stopPropagation()}
       >
         <div
-          className="p-3 border-b-3 flex flex-wrap items-center justify-between gap-2"
+          className="p-2 sm:p-3 border-b-3 flex flex-wrap items-center justify-between gap-1.5 sm:gap-2"
           style={{
             borderColor: 'var(--ui-border-outer)',
             backgroundColor: 'var(--ui-paper-alt)',
           }}
         >
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1 sm:gap-1.5">
             {TABS.map((t) => {
               const active = t.id === tab;
               return (
@@ -73,7 +73,7 @@ export function CartridgeModal({ tab, onChangeTab, onClose }: CartridgeModalProp
                     playSelectSfx();
                     onChangeTab(t.id);
                   }}
-                  className={`pixel-btn px-2.5 py-1.5 font-silk text-[11px] font-bold ${
+                  className={`pixel-btn px-2 py-1 sm:px-2.5 sm:py-1.5 font-silk text-[10px] sm:text-[11px] font-bold ${
                     active ? 'pixel-btn-primary' : ''
                   }`}
                 >
@@ -87,14 +87,14 @@ export function CartridgeModal({ tab, onChangeTab, onClose }: CartridgeModalProp
             type="button"
             onClick={onClose}
             aria-label="Close modal"
-            className="pixel-btn px-3 py-1.5 font-silk text-[11px] font-bold"
+            className="pixel-btn px-2 py-1 sm:px-3 sm:py-1.5 font-silk text-[10px] sm:text-[11px] font-bold"
           >
             <X className="w-3.5 h-3.5" />
             <span>CLOSE</span>
           </button>
         </div>
 
-        <div className="p-4 sm:p-6 overflow-y-auto retro-scroll flex-1">
+        <div className="p-3 sm:p-6 overflow-y-auto retro-scroll flex-1">
           {tab === 'skills' && <SkillsInventoryPanel />}
           {tab === 'printlet' && <PrintletFoundryPanel />}
           {tab === 'connectboard' && <ArcadeHubPanel />}
